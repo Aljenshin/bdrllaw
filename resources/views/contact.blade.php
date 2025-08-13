@@ -4,8 +4,7 @@
 
 @section('content')
 
-    <section class="hero-gradient relative overflow-hidden">
-        <div class="absolute inset-0 bg-black opacity-50"></div>
+    <section class="bg-contact-hero relative overflow-hidden">
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
             <div class="text-center text-white">
                 <h1 class="text-4xl lg:text-6xl font-bold mb-6">Contact Us</h1>

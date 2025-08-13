@@ -20,6 +20,115 @@
         .font-playfair { font-family: 'Playfair Display', serif; }
         .font-inter { font-family: 'Inter', sans-serif; }
         
+        /* Dark mode styles */
+        .dark-mode {
+            background-color: #1a1a1a !important;
+            color: #e5e5e5 !important;
+        }
+        
+        .dark-mode .nav-elegant {
+            background: rgba(26, 26, 26, 0.95) !important;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3) !important;
+        }
+        
+        .dark-mode .nav-link-elegant {
+            color: #e5e5e5 !important;
+        }
+        
+        .dark-mode .nav-link-elegant:hover {
+            color: #d4af37 !important;
+        }
+        
+        .dark-mode .dropdown-panel {
+            background: #2a2a2a !important;
+            border: 1px solid rgba(212, 175, 55, 0.4) !important;
+        }
+        
+        .dark-mode .dropdown-panel a h5 {
+            color: #e5e5e5 !important;
+        }
+        
+        .dark-mode .dropdown-panel a p {
+            color: #b0b0b0 !important;
+        }
+        
+        .dark-mode .bg-gray-50 {
+            background-color: #1a1a1a !important;
+        }
+        
+        .dark-mode .bg-white {
+            background-color: #2a2a2a !important;
+        }
+        
+        .dark-mode .text-gray-900 {
+            color: #e5e5e5 !important;
+        }
+        
+        .dark-mode .text-gray-600 {
+            color: #b0b0b0 !important;
+        }
+        
+        .dark-mode .text-gray-700 {
+            color: #d0d0d0 !important;
+        }
+        
+        .dark-mode .card-elegant {
+            background: #2a2a2a !important;
+            border: 1px solid rgba(212, 175, 55, 0.2) !important;
+        }
+        
+        .dark-mode .bg-section-light {
+            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 50%, #0f0f0f 100%) !important;
+        }
+        
+        .dark-mode .bg-section-dark {
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #2a2a2a 100%) !important;
+        }
+        
+        .dark-mode .glass-card {
+            background: rgba(42, 42, 42, 0.8) !important;
+            border: 1px solid rgba(212, 175, 55, 0.3) !important;
+        }
+        
+        .dark-mode .mobile-menu {
+            background: #2a2a2a !important;
+            border-top: 1px solid rgba(212, 175, 55, 0.3) !important;
+        }
+        
+        .dark-mode .mobile-menu a {
+            color: #e5e5e5 !important;
+        }
+        
+        .dark-mode .mobile-menu a:hover {
+            color: #d4af37 !important;
+        }
+        
+        .dark-mode .bg-gold {
+            background-color: #d4af37 !important;
+        }
+        
+        .dark-mode .text-gold {
+            color: #d4af37 !important;
+        }
+        
+        .dark-mode .border-gold {
+            border-color: #d4af37 !important;
+        }
+        
+        .dark-mode .logo-container {
+            background: #2a2a2a !important;
+            border: 2px solid rgba(212, 175, 55, 0.4) !important;
+        }
+        
+        .dark-mode .stats-counter {
+            color: #e5e5e5 !important;
+        }
+        
+        .dark-mode .experience-badge {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(184, 134, 11, 0.2)) !important;
+            border: 1px solid rgba(212, 175, 55, 0.5) !important;
+        }
+        
         .hero-gradient {
             background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
             position: relative;
@@ -34,6 +143,126 @@
             bottom: 0;
             background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23d4af37" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%23d4af37" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="%23d4af37" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
             opacity: 0.3;
+        }
+        
+        /* Background Images with Grey Overlays */
+        .bg-justice-statue {
+            background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+        }
+        
+        .bg-justice-statue::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(17, 24, 39, 0.6); /* Lighter overlay for better text clarity */
+            z-index: 1;
+        }
+        
+        .bg-scales-justice {
+            background-image: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .bg-scales-justice::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(55, 65, 81, 0.7); /* Darker grey overlay */
+            z-index: 1;
+        }
+        
+        .bg-legal-books {
+            background-image: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .bg-legal-books::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(55, 65, 81, 0.7); /* Darker grey overlay */
+            z-index: 1;
+        }
+        
+        .bg-courtroom {
+            background-image: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .bg-courtroom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(55, 65, 81, 0.75); /* Darker grey overlay */
+            z-index: 1;
+        }
+        
+        /* New background styles for other pages - NO OVERLAY for maximum text clarity */
+        .bg-home-hero {
+            background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .bg-services-hero {
+            background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .bg-services-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(17, 24, 39, 0.6); /* Light overlay for better text clarity */
+            z-index: 1;
+        }
+        
+        .bg-cases-hero {
+            background-image: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .bg-contact-hero {
+            background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        /* Ensure content is above background overlays */
+        .relative-content {
+            position: relative;
+            z-index: 10;
         }
         
         .nav-elegant {
@@ -74,7 +303,7 @@
             position: absolute;
             top: 100%;
             left: 0;
-            margin-top: 10px;
+            margin-top: 0; /* Remove gap */
             width: 24rem; /* w-96 */
             background: #ffffff;
             border: 1px solid rgba(212, 175, 55, 0.25);
@@ -83,14 +312,45 @@
             opacity: 0;
             transform: translateY(8px);
             pointer-events: none;
-            transition: all .2s ease;
+            transition: all .3s ease;
             z-index: 60;
         }
-        .group:hover > .dropdown-panel,
-        .group:focus-within > .dropdown-panel {
+        
+        /* Create invisible bridge to prevent dropdown from closing */
+        .dropdown-panel::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: 0;
+            right: 0;
+            height: 20px;
+            background: transparent;
+        }
+        
+        /* Show dropdown on hover */
+        .group:hover > .dropdown-panel {
             opacity: 1;
             transform: translateY(0);
             pointer-events: auto;
+        }
+        
+        /* Keep dropdown open when hovering over the dropdown itself */
+        .dropdown-panel:hover {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+        
+        /* Make dropdown items easier to click */
+        .dropdown-panel a {
+            padding: 12px 16px;
+            transition: all 0.2s ease;
+            display: block;
+        }
+        
+        .dropdown-panel a:hover {
+            background-color: rgba(212, 175, 55, 0.1);
+            transform: translateX(4px);
         }
         
         .btn-elegant {
@@ -112,12 +372,62 @@
             border: 1px solid rgba(212, 175, 55, 0.1);
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
             transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
         }
         
         .card-elegant:hover {
             transform: translateY(-5px);
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
             border-color: rgba(212, 175, 55, 0.3);
+        }
+        
+        /* Enhanced section backgrounds */
+        .bg-section-light {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+        }
+        
+        .bg-section-dark {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);
+        }
+        
+        /* Glass morphism effect */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Enhanced button styles */
+        .btn-enhanced {
+            background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%);
+            border: none;
+            color: white;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-enhanced::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-enhanced:hover::before {
+            left: 100%;
+        }
+        
+        .btn-enhanced:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
         }
         
         .text-gold { color: #d4af37; }
@@ -178,6 +488,36 @@
         .scroll-fade-in.is-visible { opacity: 1; transform: translateY(0); }
         .float-animation { animation: floatY 6s ease-in-out infinite; }
         @keyframes floatY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+        
+        /* Enhanced About page animations */
+        .animate-fade-in-up {
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .animate-fade-in-up-delay {
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Enhanced shadows */
+        .shadow-3xl {
+            box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        /* Smooth transitions for all elements */
+        * {
+            transition: all 0.3s ease;
+        }
 
         /* Decorative badge used on hero */
         .experience-badge {
@@ -216,6 +556,11 @@
                             </a>
                             <div class="dropdown-panel">
                                 <div class="p-4">
+                                    <a href="{{ route('about') }}#our-story" class="block">
+                                        <h5 class="text-sm font-semibold text-gray-900">Our Story</h5>
+                                        <p class="text-xs text-gray-600 mt-1">Discover the journey that led to the establishment of BDRL Law.</p>
+                                    </a>
+                                    <div class="section-divider"></div>
                                     <a href="{{ route('about') }}#mission" class="block">
                                         <h5 class="text-sm font-semibold text-gray-900">Mission</h5>
                                         <p class="text-xs text-gray-600 mt-1">Comprehensive, compassionate, and results-driven legal services protecting rights and well-being.</p>
@@ -263,8 +608,13 @@
                                 </div>
                             </div>
                         </div>
-                        <a href="{{ route('cases') }}" class="nav-link-elegant px-3 py-2 text-sm">Cases</a>
-                        <a href="{{ route('contact') }}" class="btn-elegant px-6 py-2 rounded-full text-sm">Contact Us</a>
+                                                 <a href="{{ route('cases') }}" class="nav-link-elegant px-3 py-2 text-sm">Cases</a>
+                         <a href="{{ route('contact') }}" class="btn-elegant px-6 py-2 rounded-full text-sm">Contact Us</a>
+                         
+                         <!-- Dark Mode Toggle -->
+                         <button id="darkModeToggle" class="nav-link-elegant px-3 py-2 text-sm inline-flex items-center transition-all duration-300 hover:text-gold">
+                             <i id="darkModeIcon" class="fas fa-moon text-gold"></i>
+                         </button>
                     </div>
                 </div>
                 
@@ -282,6 +632,7 @@
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-gold">
                 <a href="{{ route('home') }}" class="text-gray-700 hover:text-gold block px-3 py-2 text-base font-medium">Home</a>
                 <a href="{{ route('about') }}" class="text-gray-700 hover:text-gold block px-3 py-2 text-base font-medium">About</a>
+                <a href="{{ route('about') }}#our-story" class="text-gray-600 hover:text-gold block px-6 py-1 text-sm">• Our Story</a>
                 <a href="{{ route('about') }}#mission" class="text-gray-600 hover:text-gold block px-6 py-1 text-sm">• Mission</a>
                 <a href="{{ route('about') }}#vision" class="text-gray-600 hover:text-gold block px-6 py-1 text-sm">• Vision</a>
                 <a href="{{ route('services') }}" class="text-gray-700 hover:text-gold block px-3 py-2 text-base font-medium">Services</a>
@@ -291,8 +642,14 @@
                 <a href="{{ route('services') }}#criminal-cases" class="text-gray-600 hover:text-gold block px-6 py-1 text-sm">• Criminal Cases</a>
                 <a href="{{ route('services') }}#property-law" class="text-gray-600 hover:text-gold block px-6 py-1 text-sm">• Property Law</a>
                 <a href="{{ route('services') }}#other-services" class="text-gray-600 hover:text-gold block px-6 py-1 text-sm">• Other Services</a>
-                <a href="{{ route('cases') }}" class="text-gray-700 hover:text-gold block px-3 py-2 text-base font-medium">Cases</a>
-                <a href="{{ route('contact') }}" class="btn-elegant block px-3 py-2 text-base font-medium rounded-full text-center">Contact Us</a>
+                                 <a href="{{ route('cases') }}" class="text-gray-700 hover:text-gold block px-3 py-2 text-base font-medium">Cases</a>
+                 <a href="{{ route('contact') }}" class="btn-elegant block px-3 py-2 text-base font-medium rounded-full text-center">Contact Us</a>
+                 
+                 <!-- Mobile Dark Mode Toggle -->
+                 <button id="mobileDarkModeToggle" class="text-gray-700 hover:text-gold block px-3 py-2 text-base font-medium w-full text-left">
+                     <i id="mobileDarkModeIcon" class="fas fa-moon text-gold mr-2"></i>
+                     <span>Dark Mode</span>
+                 </button>
             </div>
         </div>
     </nav>
@@ -375,16 +732,60 @@
 
     <!-- JavaScript -->
     <script>
-        // Mobile menu toggle (guard against missing elements)
-        (function() {
-            var btn = document.querySelector('.mobile-menu-button');
-            var menu = document.querySelector('.mobile-menu');
-            if (btn && menu) {
-                btn.addEventListener('click', function() {
-                    menu.classList.toggle('hidden');
-                });
-            }
-        })();
+                 // Dark mode functionality
+         (function() {
+             var darkModeToggle = document.getElementById('darkModeToggle');
+             var mobileDarkModeToggle = document.getElementById('mobileDarkModeToggle');
+             var darkModeIcon = document.getElementById('darkModeIcon');
+             var mobileDarkModeIcon = document.getElementById('mobileDarkModeIcon');
+             var body = document.body;
+             
+             // Check for saved dark mode preference or default to light mode
+             var isDarkMode = localStorage.getItem('darkMode') === 'true';
+             
+             // Apply dark mode if it was previously enabled
+             if (isDarkMode) {
+                 body.classList.add('dark-mode');
+                 updateIcons(true);
+             }
+             
+             function toggleDarkMode() {
+                 body.classList.toggle('dark-mode');
+                 var isDark = body.classList.contains('dark-mode');
+                 localStorage.setItem('darkMode', isDark);
+                 updateIcons(isDark);
+             }
+             
+             function updateIcons(isDark) {
+                 if (isDark) {
+                     darkModeIcon.className = 'fas fa-sun text-gold';
+                     mobileDarkModeIcon.className = 'fas fa-sun text-gold';
+                 } else {
+                     darkModeIcon.className = 'fas fa-moon text-gold';
+                     mobileDarkModeIcon.className = 'fas fa-moon text-gold';
+                 }
+             }
+             
+             // Add event listeners
+             if (darkModeToggle) {
+                 darkModeToggle.addEventListener('click', toggleDarkMode);
+             }
+             
+             if (mobileDarkModeToggle) {
+                 mobileDarkModeToggle.addEventListener('click', toggleDarkMode);
+             }
+         })();
+         
+         // Mobile menu toggle (guard against missing elements)
+         (function() {
+             var btn = document.querySelector('.mobile-menu-button');
+             var menu = document.querySelector('.mobile-menu');
+             if (btn && menu) {
+                 btn.addEventListener('click', function() {
+                     menu.classList.toggle('hidden');
+                 });
+             }
+         })();
 
         // IntersectionObserver for reveal animations and counter start
         (function() {

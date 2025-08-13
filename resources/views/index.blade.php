@@ -4,8 +4,7 @@
 
 @section('content')
     <!-- Hero Section with Enhanced Design -->
-    <section class="hero-gradient relative overflow-hidden min-h-screen flex items-center">
-        <div class="absolute inset-0 bg-black opacity-40"></div>
+    <section class="bg-home-hero relative overflow-hidden min-h-screen flex items-center">
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <!-- Hero Content -->
@@ -407,6 +406,92 @@
                         <h3 class="text-lg font-playfair font-semibold mb-3">BDRL Law Wins Award</h3>
                         <p class="text-gray-600 mb-4">Our firm recognized for excellence in family law practice...</p>
                         <a href="#" class="text-gold hover:text-yellow-600 font-medium">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-fade-in">
+                <h2 class="text-4xl font-playfair font-bold mb-4">Our Mission & Vision</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Discover what drives us and where we're headed
+                </p>
+            </div>
+            
+            <!-- Tab Navigation -->
+            <div class="flex justify-center mb-12">
+                <div class="bg-white rounded-full p-2 flex shadow-lg">
+                    <button id="mission-tab" class="tab-button active px-8 py-3 rounded-full font-semibold transition-all duration-300" onclick="showTab('mission')">
+                        <i class="fas fa-bullseye mr-2"></i>Mission
+                    </button>
+                    <button id="vision-tab" class="tab-button px-8 py-3 rounded-full font-semibold transition-all duration-300" onclick="showTab('vision')">
+                        <i class="fas fa-eye mr-2"></i>Vision
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Tab Content -->
+            <div class="max-w-4xl mx-auto">
+                <!-- Mission Content -->
+                <div id="mission-content" class="tab-content active">
+                    <div class="card-elegant rounded-xl p-8">
+                        <div class="text-gold text-4xl mb-4">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 class="text-xl font-playfair font-semibold mb-4">Our Mission</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            To provide exceptional legal services with integrity, dedication, and unwavering commitment to justice. 
+                            We strive to be the trusted legal partner for individuals and businesses, ensuring their rights are protected 
+                            and their legal needs are met with the highest standards of professionalism and ethical practice.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <i class="fas fa-balance-scale text-gold mr-3"></i>
+                                <span class="text-gray-600">Upholding the law with fairness and integrity</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-users text-gold mr-3"></i>
+                                <span class="text-gray-600">Dedicated to serving our clients' best interests</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-star text-gold mr-3"></i>
+                                <span class="text-gray-600">Delivering outstanding legal solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Vision Content -->
+                <div id="vision-content" class="tab-content hidden">
+                    <div class="card-elegant rounded-xl p-8">
+                        <div class="text-gold text-4xl mb-4">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="text-xl font-playfair font-semibold mb-4">Our Vision</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            To be the leading law firm in the region, recognized for our innovative legal solutions, 
+                            exceptional client service, and commitment to community development. We envision a future 
+                            where access to quality legal services is available to all, and where justice prevails 
+                            through our dedicated advocacy and professional excellence.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <i class="fas fa-rocket text-gold mr-3"></i>
+                                <span class="text-gray-600">Embracing modern legal practices and technology</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-globe text-gold mr-3"></i>
+                                <span class="text-gray-600">Setting standards in legal excellence</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-heart text-gold mr-3"></i>
+                                <span class="text-gray-600">Building stronger communities through justice</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
